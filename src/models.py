@@ -4,6 +4,7 @@ from sklearn.ensemble import RandomForestClassifier
 import xgboost as xgb
 import torch
 import torch.nn as nn
+from torch.utils.data import TensorDataset, DataLoader
 from sklearn.metrics import accuracy_score
 
 class BaselineModel:

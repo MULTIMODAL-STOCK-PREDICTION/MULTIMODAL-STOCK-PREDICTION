@@ -15,7 +15,7 @@ def plot_model_comparison(results, save_path="results/model_comparison.png"):
     plt.ylabel('Score')
     plt.xticks(rotation=45)
     plt.tight_layout()
-    plt.save(save_path)
+    plt.savefig(save_path)
     print(f"Saved model comparison plot to {save_path}")
     plt.close()
 
