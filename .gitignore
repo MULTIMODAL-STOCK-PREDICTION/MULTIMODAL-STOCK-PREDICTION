@@ -1,5 +1,4 @@
 .env
-/results
 *.pyc
 src/__pycache__/visualization.cpython-310.pyc
 src/__pycache__/models.cpython-310.pyc
