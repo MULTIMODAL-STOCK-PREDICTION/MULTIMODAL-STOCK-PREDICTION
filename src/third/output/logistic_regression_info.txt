@@ -1,0 +1,16 @@
+Model: Logistic Regression
+==================================================
+
+Test Performance:
+  Accuracy: 0.5194
+  Precision: 0.5194
+  Recall: 1.0000
+  F1-Score: 0.6837
+
+==================================================
+Best Hyperparameters:
+  C: 2
+  class_weight: balanced
+  max_iter: 10000
+  penalty: l2
+  solver: liblinear
