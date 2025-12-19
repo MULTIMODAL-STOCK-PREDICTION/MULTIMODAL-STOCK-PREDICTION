@@ -1,0 +1,18 @@
+Model: Random Forest
+==================================================
+
+Test Performance:
+  Accuracy: 0.4961
+  Precision: 0.5115
+  Recall: 0.6642
+  F1-Score: 0.5779
+
+==================================================
+Best Hyperparameters:
+  class_weight: None
+  max_depth: 10
+  max_features: sqrt
+  min_samples_leaf: 1
+  min_samples_split: 2
+  min_weight_fraction_leaf: 0.1
+  n_estimators: 50
