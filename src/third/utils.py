@@ -115,7 +115,7 @@ def split_dataset(X, y):
         test_size=0.40,  # 40% for validation + test
         random_state=RANDOM_STATE, 
         stratify=y,
-        shuffle=True  # Explicitly shuffle data
+        shuffle=False     # Explicitly shuffle data
     )
     
     # Second split: Split temp into 50% validation, 50% test (20% and 20% of total)
@@ -124,7 +124,7 @@ def split_dataset(X, y):
         test_size=0.50,  # 50% of 40% = 20% of total
         random_state=RANDOM_STATE, 
         stratify=y_temp,
-        shuffle=True  # Explicitly shuffle data
+        shuffle=False  # Explicitly shuffle data
     )
     
     print(f"Training set: {X_train.shape} ({len(X_train)/len(X)*100:.1f}%)")

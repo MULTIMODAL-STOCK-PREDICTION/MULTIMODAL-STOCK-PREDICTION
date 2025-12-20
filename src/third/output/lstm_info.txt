@@ -1,0 +1,49 @@
+Model: LSTM (Long Short-Term Memory)
+==================================================
+
+Test Performance:
+  Accuracy: 0.4758
+  Precision: 0.4961
+  Recall: 0.4961
+  F1-Score: 0.4961
+
+==================================================
+Best Hyperparameters:
+  units: 64
+  dropout: 0.3
+  l2_reg: 0.001
+  learning_rate: 0.001
+  batch_size: 32
+  sequence_length: 10
+
+==================================================
+Model Architecture:
+Model: "sequential"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ lstm (LSTM)                 (None, 10, 64)            22016     
+                                                                 
+ batch_normalization (BatchN  (None, 10, 64)           256       
+ ormalization)                                                   
+                                                                 
+ dropout (Dropout)           (None, 10, 64)            0         
+                                                                 
+ lstm_1 (LSTM)               (None, 32)                12416     
+                                                                 
+ batch_normalization_1 (Batc  (None, 32)               128       
+ hNormalization)                                                 
+                                                                 
+ dropout_1 (Dropout)         (None, 32)                0         
+                                                                 
+ dense (Dense)               (None, 32)                1056      
+                                                                 
+ dropout_2 (Dropout)         (None, 32)                0         
+                                                                 
+ dense_1 (Dense)             (None, 1)                 33        
+                                                                 
+=================================================================
+Total params: 35,905
+Trainable params: 35,713
+Non-trainable params: 192
+_________________________________________________________________
